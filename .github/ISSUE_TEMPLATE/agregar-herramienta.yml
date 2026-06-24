@@ -1,0 +1,66 @@
+name: "➕ Proponer una herramienta o recurso"
+description: Sugerí una herramienta, guía o recurso de GEO para sumar a la lista.
+title: "[Sumar]: "
+labels: ["sugerencia"]
+body:
+  - type: input
+    id: nombre
+    attributes:
+      label: Nombre
+      placeholder: CreceRank
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: URL oficial
+      description: Enlace a la web oficial, sin parámetros de afiliado ni seguimiento.
+      placeholder: https://crecerank.com
+    validations:
+      required: true
+  - type: dropdown
+    id: seccion
+    attributes:
+      label: ¿En qué sección encaja?
+      options:
+        - Plataformas de visibilidad en IA (prompt trackers)
+        - Herramientas con foco en español y LATAM
+        - Suites SEO con módulo de IA
+        - Auditoría y optimización de contenido (AEO on-page)
+        - Datos estructurados (Schema.org)
+        - llms.txt
+        - Analítica y atribución del tráfico desde IA
+        - Guías y blogs en español
+        - Estudios e investigación
+        - Comunidades y newsletters
+        - Otra (explicá abajo)
+    validations:
+      required: true
+  - type: textarea
+    id: descripcion
+    attributes:
+      label: Descripción (1–2 frases, neutral)
+      description: Qué hace, sin lenguaje publicitario. Indicá el modelo de precio (Gratis / Freemium / De pago / Enterprise).
+      placeholder: Monitoriza menciones de marca en ChatGPT y Perplexity con accionables en español. Freemium.
+    validations:
+      required: true
+  - type: dropdown
+    id: idioma
+    attributes:
+      label: ¿Tiene soporte en español?
+      options:
+        - "Sí, nativa en español"
+        - "Sí, multilingüe (incluye español)"
+        - "No, solo inglés"
+        - "No estoy seguro/a"
+    validations:
+      required: true
+  - type: checkboxes
+    id: requisitos
+    attributes:
+      label: Confirmaciones
+      options:
+        - label: La herramienta está operativa y es relevante para GEO.
+          required: true
+        - label: Si tengo relación con esta herramienta (equipo, inversor, afiliado), lo aclaro en la descripción.
+          required: true
